@@ -1,0 +1,15 @@
+[project]
+name = "university_registration"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Mohamed",email = "mohamedahamedassane@gmail.com"},
+]
+dependencies = ["fastapi>=0.165.0", "uvicorn[standard]>=0.54.0", "sqlalchemy>=2.1.9", "psycopg[binary]>=3.3.9", "python-dotenv>=1.2.4", "pwdlib[argon2]>=0.4.2", "email-validator>=2.4.0", "python-jose>=3.5.0", "python-multipart>=0.0.34", "argon2-cffi>=25.1.0"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false
